@@ -1,0 +1,111 @@
+﻿# U585 demo 17 VCP capture
+# port=COM3 baud=115200 seconds=12 fault=OFF
+# utc=2026-12-14T13:31:36.8848502Z
+
+[S] Secure world ready
+[NS] [U585][17] HTS221 humidity/temp with factory calibration
+[NS] [U585][17] i2c_ready=1
+[NS] [U585][17] WHO_AM_I=188
+[NS] [U585][17] who_ok=1
+[NS] [U585][17] calib_read_ok=1
+[NS] [U585][17] calib_ready=1
+[NS] [U585][17] H0_RH=31.00
+[NS] [U585][17] H1_RH=69.50
+[NS] [U585][17] H0_OUT=1
+[NS] [U585][17] H1_OUT=-10875
+[NS] [U585][17] T0_DEGC=20.37
+[NS] [U585][17] T1_DEGC=33.87
+[NS] [U585][17] T0_OUT=2
+[NS] [U585][17] T1_OUT=715
+[NS] [U585][17] ctrl_write_ok=1
+[NS] [U585][17] ctrl_read_ok=1
+[NS] [U585][17] ctrl_reg1=133
+[NS] [U585][17] time_ms=50
+[NS] [U585][17] raw_hum=59387
+[NS] [U585][17] raw_temp=65469
+[NS] [U585][17] raw_hum_s16=-6149
+[NS] [U585][17] raw_temp_s16=-67
+[NS] [U585][17] humidity_rh=52.77
+[NS] [U585][17] temp_c=19.07
+[NS] [U585][17] time_ms=1072
+[NS] [U585][17] raw_hum=60945
+[NS] [U585][17] raw_temp=91
+[NS] [U585][17] raw_hum_s16=-4591
+[NS] [U585][17] raw_temp_s16=91
+[NS] [U585][17] humidity_rh=47.26
+[NS] [U585][17] temp_c=22.06
+[NS] [U585][17] time_ms=2093
+[NS] [U585][17] raw_hum=60954
+[NS] [U585][17] raw_temp=94
+[NS] [U585][17] raw_hum_s16=-4582
+[NS] [U585][17] raw_temp_s16=94
+[NS] [U585][17] humidity_rh=47.22
+[NS] [U585][17] temp_c=22.12
+[NS] [U585][17] time_ms=3114
+[NS] [U585][17] raw_hum=60963
+[NS] [U585][17] raw_temp=93
+[NS] [U585][17] raw_hum_s16=-4573
+[NS] [U585][17] raw_temp_s16=93
+[NS] [U585][17] humidity_rh=47.19
+[NS] [U585
+][17] temp_c=22.10
+[NS] [U585][17] time_ms=4135
+[NS] [U585][17] raw_hum=60
+945
+[NS] [U585][17] raw_temp=93
+[NS] [U585][17] raw_hum_s16=-4591
+[NS] [U585][17] raw_temp_s16=93
+[NS] [U585][17] humidity_rh=47.26
+[NS] [U585][17] temp_c=22.10
+[NS] [U585][17] time_ms=5156
+[NS] [U585][17] raw_hum=60974
+[NS] [U585][17] raw_temp=95
+[NS] [U585][17] raw_hum_s16=-4562
+[NS] [U585][17] raw_temp_s16=95
+[NS] [U585][17] humidity_rh=47.15
+[NS] [U585][17] temp_c=22.14
+[NS] [U585][17] time_ms=6177
+[NS] [U585][17] raw_hum=60968
+[NS] [U585][17] raw_temp=95
+[NS] [U585][17] raw_hum_s16=-4568
+[NS] [U585][17] raw_temp_s16=95
+[NS] [U585][17] humidity_rh=47.17
+[NS] [U585][17] temp_c=22.14
+[NS] [U585][17] time_ms=7198
+[NS] [U585][17] raw_hum=60977
+[NS] [U585][17] raw_temp=96
+[NS] [U585][17] raw_hum_s16=-4559
+[NS] [U585][17] raw_temp_s16=96
+[NS] [U585][17] humidity_rh=47.14
+[NS] [U585][17] temp_c=22.15
+[NS] [U585][17] time_ms=8219
+[NS] [U585][17] raw_hum=60944
+[NS] [U585][17] raw_temp=95
+[NS] [U585][17] raw_hum_s16=-4592
+[NS] [U585][17] raw_temp_s16=95
+[NS] [U585][17] humidity_rh=47.26
+[NS] [U585][17] temp_c=22.14
+[NS] [U585][17] time_ms=9240
+[NS] [U585][17] raw_hum=60999
+[NS] [U585][17] raw_temp=98
+[NS] [U585][17] raw_hum_s16=-4537
+[NS] [U585][17] raw_temp_s16=98
+[NS] [U585][17] humidity_rh=47.06
+[NS] [U585][17] temp_c=22.19
+[NS] [U585][17] time_ms=10261
+[NS] [U585][17] raw_hum=60985
+[NS] [U585][17] raw_temp=96
+[NS] [U585][17] raw_hum_s16=-4551
+[NS] [U585][17] raw_temp_s16=96
+[NS] [U585][17] humidity_rh
+=47.11
+[NS] [U585][17] temp_c=22.15
+[NS] [U585][17] time_ms=11282
+[NS] [U585][17] raw_hum=61013
+[NS] [U585][17] raw_temp=97
+[NS] [U585][17] raw_hum_s16=-4523
+[NS] [U585][17] raw_temp_s16=97
+[NS] [U
+585][17] humidity_rh=47.01
+[NS] [U585][17] temp_c=22.17
+[NS] [U585]
